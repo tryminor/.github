@@ -8,3 +8,9 @@
   Music shouldn't be scattered across apps.<br>
   We're building Minor to bring it all together.
 </h3>
+
+<p align="center">
+  <a href="https://t.me/sometunnel"><img src="https://raw.githubusercontent.com/tryminor/.github/main/assets/telegram-button.svg" alt="Telegram" height="48"></a>
+  <a href="https://discord.gg/e3T5jgys6N"><img src="https://raw.githubusercontent.com/tryminor/.github/main/assets/discord-button.svg" alt="Discord" height="48"></a>
+  <a href="https://github.com/duesti"><img src="https://raw.githubusercontent.com/tryminor/.github/main/assets/github-button.svg" alt="Frontman GitHub" height="48"></a>
+</p>
