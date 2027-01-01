@@ -1,1 +1,1 @@
-"[Minor](https://raw.githubusercontent.com/tryminor/.github/main/assets/banner.png)
+![Minor](https://raw.githubusercontent.com/tryminor/.github/main/assets/banner.png)
