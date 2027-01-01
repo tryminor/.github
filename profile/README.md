@@ -11,7 +11,7 @@
 
 <p align="center">
   <br>
-  <a href="https://t.me/sometunnel"><img src="https://raw.githubusercontent.com/tryminor/.github/main/assets/telegram-button.svg" alt="Telegram" height="48"></a>&ensp;
+  <a href="https://t.me/sometunnel"><img src="https://raw.githubusercontent.com/tryminor/.github/d7439fcb423b9e123c4060ec053f6c3616a80b76/assets/telegram-button.svg" alt="Telegram" height="48"></a>&ensp;
   <a href="https://discord.gg/e3T5jgys6N"><img src="https://raw.githubusercontent.com/tryminor/.github/main/assets/discord-button.svg" alt="Discord" height="48"></a>&ensp;
   <a href="https://github.com/duesti"><img src="https://raw.githubusercontent.com/tryminor/.github/main/assets/github-button.svg" alt="Frontman GitHub" height="48"></a>
 </p>
