@@ -1,6 +1,8 @@
 ![Minor](https://raw.githubusercontent.com/tryminor/.github/main/assets/banner.png)
 
-<h1 align="center">A better way to listen.</h1>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tryminor/.github/main/assets/title.svg" alt="A better way to listen.">
+</p>
 
 <h3 align="center">
   Music shouldn't be scattered across apps.<br>
